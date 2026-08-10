@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!DO<!DOCTYPE html>
 <html lang="eng">
  <head>
     <meta charset="UTF-8">
@@ -91,7 +91,7 @@
                             Focused on backend systems and software engineering.
                         </p>
                         <ul class="experience-tags">
-                            <li>4.0 GPA</li>
+                            <li>3.9/ 4.0 GPA</li>
                             <li>Dean's List</li>
                         </ul>
                     </div>
@@ -100,30 +100,43 @@
                     <div class="experience-date">2026 - Present</div>
                     <div class="experience-details">
                         <h3 class="experience-title">
-                            <a href="#https://www.breakthroughtech.org/programs/the-ai-program/" target="blank">
+                            <a href="https://news.mit.edu/2023/break-through-tech-ai-mit-0118?utm_source=chatgpt.com" target="_blank">
                                 AI/ML Program · Break Through Tech
                             </a>
                         </h3>
                         <p class="experience-desc">
-                            External program focused on building and deploying real-world AI systems. 
+                            Selected from over 3,000 applicants for Break Through Tech at Cornell Tech's highly selective, year-long AI/ML Program. 
+                            Through hands-on projects, mentorship, and technical training, I'm gaining practical experience across the full machine 
+                            learning lifecycle, including problem definition, data preprocessing, exploratory data analysis, model training, and evaluation. 
+                            My projects have explored classification models, neural networks, large language models (LLMs), Retrieval-Augmented Generation (RAG), 
+                            agentic AI, and computer vision. This fall, I'll collaborate with industry professionals to develop an AI solution for a real-world business challenge.
                         </p>
                         <ul class="experience-tags">
-                            <li>Mechine Learning</li>
-                            <li>Python</li>
+                            <li>Machine Learning</li>
                             <li>Neural Networks</li>
+                            <li>LLMs</li>
+                            <li>Agentic AI</li>
+                            <li>Computer Vision</li>
                         </ul>
                     </div>
                 </div>
                 <div class="experience-card">
                     <div class="experience-date">2024</div>
                     <div class="experience-details">
-                        <h3 class="experience-title">Clean Energy Academy · National Grid</h3>
+                        <h3 class="experience-title">
+                            <a href="https://www.nationalgrid.com/news/national-grid-hires-almost-70-adults-educates-nearly-1000-students-first-year-workforce-development?utm_source=chatgpt.com" target="_blank">
+                                Clean Energy Academy · National Grid
+                            </a>
+                        </h3>
                         <p class="experience-desc">
-                            Participated in an 8-week industry mentorship program focused on 
-                            clean energy and sustainable systems. Contributed to a capstone 
-                            project solving real-world energy challenges alongside experienced 
-                            professionals, with emphasis on leadership, innovation, and 
-                            ethical decision-making.
+                            Selected for National Grid's 8-week Clean Energy Careers Academy, 
+                            where I collaborated with industry mentors to explore clean energy technologies, 
+                            sustainability, and innovation. As part of a multidisciplinary team, 
+                            I designed a renewable energy solution for long-term space missions, 
+                            proposing the use of multi-junction solar cells to provide reliable, 
+                            on-planet power generation in extreme environments. 
+                            The program strengthened my skills in engineering design, collaboration, 
+                            and solving complex, real-world challenges.
                         </p>
                         <ul class="experience-tags">
                             <li>Clean Energy</li>
@@ -191,7 +204,7 @@
                     <div class="experience-date">2020 - 2023</div>
                     <div class="experience-details">
                         <h3 class="experience-title">
-                            <a href="#https://botpot.ai/" target="blank">
+                            <a href="https://botpot.ai/" target="_blank">
                                 Software Engineer · BOTPOT.ai
                             </a>
                             
@@ -220,7 +233,7 @@
                     <div class="experience-date">2019</div>
                     <div class="experience-details">
                         <h3 class="experience-title">
-                            <a href="#https://about.greenchoicenow.com" target="blank">
+                            <a href="https://about.greenchoicenow.com" target="_blank">
                                 Data Analyst Intern · GreenChoice
                             </a>
                             
@@ -251,7 +264,39 @@
         <!--projects-->
         <section id="projects">
             <div>
-                <!--project 1-->
+                 <!--project 1-->
+                 <div class="experience-card">
+                    <div>
+                        <img src="/images/training-validation-acc.png" 
+                        alt="Verizon Frontline first responders at an incident scene" 
+                        class="project-img">
+                    </div>
+                    <div class="experience-details">
+                        <h3 class="experience-title">
+                            <a href="https://github.com/Akhaled19/NYC-Airbnb-Price-Tier-Prediction" target="_blank">
+                                NYC Airbnb Price Prediction · Break Through Tech AI Program
+                            </a>
+                        </h3>
+                        <p class="experience-desc">
+                            I built a price-tier classifier for NYC Airbnb listings, comparing Logistic Regression against a neural 
+                            network to predict whether a listing lands in the top 25% by price. Midway through, I noticed my model had 
+                            collapsed to predicting the same class for nearly every listing, and traced the bug through systematic 
+                            testing to two corrupted columns holding sentinel placeholder values in the billions instead of real data. 
+                            Fixing the scaling pipeline and removing the corrupted features took accuracy from worse than a majority-class 
+                            guess to 76%, and my final models reached up to 84% accuracy with a 0.71 PR-AUC on this imbalanced classification 
+                            task. I used the fitted model's coefficients to surface actionable pricing insights and recommended which model 
+                            to deploy based on interpretability trade-offs, not just raw performance.
+                        </p>
+                        <ul class="experience-tags">
+                            <li>Python</li>
+                            <li>Predictive Modeling</li>
+                            <li>Data Cleaning</li>
+                            <li>Neural Networks</li>
+                            <li>Scikit-Learn</li>
+                        </ul>
+                    </div>
+                </div>
+                <!--project 2-->
                 <div class="experience-card">
                     <div>
                         <img src="https://www.verizon.com/about/sites/default/files/2025-10/vz-frontline-app-dev-challenge-1230x690.jpg" 
@@ -260,16 +305,19 @@
                     </div>
                     <div class="experience-details">
                         <h3 class="experience-title">
-                            <a href="#https://github.com/youssefysallam/PSCCompanion" target="blank">
+                            <a href="https://youssefysallam.github.io/ui-project-site" target="_blank">
                                 First Responder App · Verizon Frontline App Developer Challenge
                             </a>
                         </h3>
                         <p class="experience-desc">
-                            Building a React frontend for a real-time incident coordination tool 
-                            for first responders, grounded in user research across incident commanders, 
-                            firefighters, and EMS leads. Developed for the Verizon Frontline App 
-                            Developer Challenge — a nationwide competition for the most innovative 
-                            public safety app.
+                            I interviewed incident commanders, firefighters, and EMS leads to understand how first responders coordinate 
+                            under extreme stress, then built every design decision around what I learned. I redesigned the check-in flow 
+                            from a three-step radio exchange into a one-tap broadcast, so a responder in gloves and low visibility can 
+                            report status to their entire team instantly. I also built an automatic safety system: if a responder stops 
+                            moving inside a hazard zone for two minutes, the app fires a 15-second confirmation warning, then automatically 
+                            dispatches the two nearest qualified teammates with directions, no button press required. The result: a fully 
+                            working prototype submitted for the Verizon Frontline App Developer Challenge, awarded a perfect score by our 
+                            UX/UI professor for design quality and adherence to core UX principles.
                         </p>
                         <ul class="experience-tags">
                             <li>React</li>
@@ -277,12 +325,11 @@
                             <li>UX Research</li>
                             <li>Public Safety</li>
                             <li>Verizon Frontline</li>
-                            <li>In Progress</li>
                         </ul>
                     </div>
                 </div>
     
-                <!--project 2-->
+                <!--project 3-->
                 <div class="experience-card">
                     <div class="img">
                         <img src="/images/smartSys.png" 
@@ -291,7 +338,7 @@
                     </div>
                     <div class="experience-details">
                         <h3 class="experience-title">
-                            <a href="#https://github.com/Akhaled19/AutoWateringSystem" target="blank">
+                            <a href="https://github.com/Akhaled19/AutoWateringSystem" target="_blank">
                                 Smart Plant Monitoring & Watering System 
                             </a>
                         </h3>
